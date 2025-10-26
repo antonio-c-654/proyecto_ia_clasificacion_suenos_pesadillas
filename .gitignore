@@ -1,0 +1,7 @@
+# Evitar subir el modelo pesado (250 MB)
+modelo_sueno_pesadilla_24.zip
+
+# Archivos de entorno / sistema
+.env
+*.log
+.DS_Store

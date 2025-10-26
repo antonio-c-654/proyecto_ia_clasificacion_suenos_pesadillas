@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "_id",
+    "accuracy",
+    "epochs",
+    "f1",
+    "fecha",
+    "filas_usadas",
+    "max_len",
+    "modelo_base",
+    "porcentaje_dataset",
+    "precision",
+    "recall"
+  ],
+  "properties": {
+    "_id": {
+      "$ref": "#/$defs/ObjectId"
+    },
+    "accuracy": {
+      "$ref": "#/$defs/Double"
+    },
+    "batch_size": {
+      "type": "integer"
+    },
+    "epochs": {
+      "type": "integer"
+    },
+    "f1": {
+      "$ref": "#/$defs/Double"
+    },
+    "fecha": {
+      "type": "string"
+    },
+    "filas_usadas": {
+      "type": "integer"
+    },
+    "learning_rate": {
+      "$ref": "#/$defs/Double"
+    },
+    "loss": {
+      "$ref": "#/$defs/Double"
+    },
+    "max_len": {
+      "type": "integer"
+    },
+    "modelo_base": {
+      "type": "string"
+    },
+    "nota": {
+      "type": "string"
+    },
+    "porcentaje_dataset": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "$ref": "#/$defs/Double"
+        }
+      ]
+    },
+    "precision": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Double"
+        },
+        {
+          "type": "integer"
+        }
+      ]
+    },
+    "recall": {
+      "$ref": "#/$defs/Double"
+    },
+    "test_size": {
+      "$ref": "#/$defs/Double"
+    },
+    "weight_decay": {
+      "$ref": "#/$defs/Double"
+    }
+  },
+  "$defs": {
+    "ObjectId": {
+      "type": "object",
+      "properties": {
+        "$oid": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{24}$"
+        }
+      },
+      "required": [
+        "$oid"
+      ],
+      "additionalProperties": false
+    },
+    "Double": {
+      "oneOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$numberDouble": {
+              "enum": [
+                "Infinity",
+                "-Infinity",
+                "NaN"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
