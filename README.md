@@ -19,7 +19,7 @@ Desarrollar un sistema capaz de analizar texto subjetivo relacionado con el subc
 → Visualizaciones y gráficos.
 
 - 📁 modelo final/
-→ Modelo entrenado listo para ser cargado e inferir.
+→ Modelo entrenado listo para ser cargado e inferir. ``[No incluido debido a su peso (250 MB)]``
 
 - 📁 datasets e historial de experimentos/
 → Datasets procesados (CSV) y el historial de hiperparámetros y métricas (JSON).
