@@ -2,6 +2,9 @@
 
 Este proyecto utiliza un **modelo de lenguaje natural (NLP) basado en DistilBERT** para **clasificar textos** extraídos de Reddit como **sueños** o **pesadillas**. Incluye scraping de datos, preprocesamiento, entrenamiento del modelo, evaluación de resultados y visualizaciones en Power BI.
 
+## 🔗 Demo en Hugging Face
+El modelo está desplegado y disponible para probarlo directamente [aquí](https://huggingface.co/spaces/antonio-c-654/space_suenos_pesadillas_distilbert).
+
 ## 🎯 Objetivo
 Desarrollar un sistema capaz de analizar texto subjetivo relacionado con el subconsciente humano y clasificarlo automáticamente como sueño o pesadilla mediante IA.
 
